@@ -32,13 +32,11 @@
 
 ## ✨ Features
 
-- **🎯 Authentic Wordle Mechanics**: Accurate duplicate letter evaluation algorithm (green priority matches, yellow count limits, and absent tracking).
-- **🎨 Fluid Micro-Interactions**: Realistic 3D flip card animations with staggered delay, shake feedback on invalid words, and celebratory confetti upon victory.
-- **⏱️ Live Game Timer**: Real-time solve timer tracking your duration from the first guess to completion.
-- **🌓 Adaptive Theming**: Built-in dark and light mode powered by OKLCH color palettes and system preference detection.
-- **📱 Universal Responsiveness**: Interactive virtual keyboard with live letter states and full physical keyboard listener support for desktop and mobile.
-- **⚡ Zero Latency & Offline Ready**: Embedded dictionaries containing 2,300+ target solution words and 10,000+ valid guess words with no external API latency.
-- **🔗 Score Sharing**: 1-click clipboard score sharing to challenge friends with your completion time.
+- **Authentic Wordle rules** — Exact duplicate-letter evaluation with priority green, yellow, and absent tracking.
+- **Fluid animations** — Staggered 3D tile flips, invalid-word shake feedback, and victory confetti.
+- **Offline dictionaries** — Embedded 2,300+ answers and 10,000+ valid guesses with zero API latency.
+- **Responsive & themed** — Physical and on-screen keyboard support with adaptive light/dark OKLCH palettes.
+- **Timer & sharing** — Live solve timer and one-click clipboard score sharing.
 
 ---
 
