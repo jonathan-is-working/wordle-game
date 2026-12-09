@@ -2,8 +2,8 @@
 
 # 🟩 Wordle
 
-**A sleek, responsive, and beautifully animated modern Wordle clone.**  
-*Built with Next.js 16 (Turbopack), React 19, Tailwind CSS v4, and Framer Motion.*
+**Responsive, animated Wordle clone for the browser.**
+_Play offline with built-in word lists, light and dark themes, a solve timer, and one-click score sharing._
 
 [![CI](https://img.shields.io/github/actions/workflow/status/jonathan-is-working/wordle-game/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/jonathan-is-working/wordle-game/actions)
 [![Language](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="#-features">Features</a> •
   <a href="#-quick-start">Quick Start</a> •
-  <a href="#-architecture">Architecture</a> •
+  <a href="#%EF%B8%8F-commands">Commands</a> •
   <a href="#-contributing">Contributing</a> •
   <a href="#-license">License</a>
 </p>
@@ -32,89 +32,44 @@
 
 ## ✨ Features
 
-- **Authentic Wordle rules** — Exact duplicate-letter evaluation with priority green, yellow, and absent tracking.
-- **Fluid animations** — Staggered 3D tile flips, invalid-word shake feedback, and victory confetti.
-- **Offline dictionaries** — Embedded 2,300+ answers and 10,000+ valid guesses with zero API latency.
-- **Responsive & themed** — Physical and on-screen keyboard support with adaptive light/dark OKLCH palettes.
-- **Timer & sharing** — Live solve timer and one-click clipboard score sharing.
+- **Classic Wordle rules** - Accurate green, yellow, and gray letter hints, including duplicate letters.
+- **Smooth feedback** - Flipping tiles, invalid-word shake, and victory animations.
+- **Built-in word lists** - Over 2,300 answers and 10,000 valid guesses included offline.
+- **Desktop & mobile ready** - Play with a physical or on-screen keyboard in light or dark mode.
+- **Timer & sharing** - Track your solve time and copy your result grid in one click.
 
 ---
 
 ## 🚀 Quick Start
 
-### Prerequisites
+**Prerequisites:** Node.js 20+ and `pnpm` (or `npm` / `yarn`).
 
-- **Node.js** 20.x or higher
-- **pnpm** (recommended) or npm / yarn
-
-### Installation & Run
-
-```bash
-# 1. Clone the repository
+```sh
 git clone https://github.com/jonathan-is-working/wordle-game.git
-cd wordle
-
-# 2. Install dependencies
+cd wordle-game
 pnpm install
-
-# 3. Start the development server
 pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Available Commands
-
-```bash
-pnpm dev        # Start development server with Turbopack
-pnpm build      # Compile production build & check TypeScript types
-pnpm start      # Run production server
-pnpm lint       # Run ESLint 9 checks
-pnpm typecheck  # Run strict TypeScript compiler checks (noEmit)
-```
-
 ---
 
-## 🏗️ Architecture
+## ⌨️ Commands
 
-```text
-wordle/
-├── .github/
-│   └── workflows/
-│       └── ci.yml             # GitHub Actions CI workflow (lint, typecheck, build)
-├── app/
-│   ├── globals.css            # Tailwind CSS v4 variables & OKLCH color theme
-│   ├── layout.tsx             # Root layout, Open Graph metadata & ThemeProvider
-│   └── page.tsx               # Core game loop & state management
-├── components/
-│   ├── game-timer.tsx         # Live game stopwatch
-│   ├── how-to-play-modal.tsx  # Game rules & visual tile examples
-│   ├── keyboard-key.tsx       # Virtual keyboard individual key button
-│   ├── main-menu.tsx          # Animated title splash screen
-│   ├── settings-modal.tsx     # Theme switcher modal
-│   ├── theme-provider.tsx     # Next-themes client provider
-│   ├── wordle-grid.tsx        # 6-row guessing grid
-│   ├── wordle-keyboard.tsx    # QWERTY on-screen keyboard
-│   └── wordle-tile.tsx        # Individual animated letter tile
-├── lib/
-│   ├── utils.ts               # Classname utilities (clsx + tailwind-merge)
-│   ├── word-utils.ts          # Wordle validation & letter matching algorithm
-│   └── words.ts               # Curated target and valid word dictionaries
-├── public/                    # Web app icons and favicons
-├── eslint.config.mjs          # ESLint 9 flat configuration
-├── next.config.mjs            # Next.js 16 configuration
-├── package.json               # Package manifest (12 lightweight dependencies)
-├── tsconfig.json              # TypeScript configuration
-├── LICENSE-APACHE             # Apache 2.0 License
-├── LICENSE-MIT                # MIT License
-└── README.md                  # Documentation
-```
+| Command | Description |
+| :--- | :--- |
+| `pnpm dev` | Start the local development server |
+| `pnpm build` | Build for production and typecheck |
+| `pnpm start` | Serve the production build |
+| `pnpm lint` | Run ESLint checks |
+| `pnpm typecheck` | Run TypeScript type checks |
 
 ---
 
 ## 🤝 Contributing
 
-Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md).
+Issues and pull requests are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks and guidelines.
 
 ---
 
@@ -123,5 +78,5 @@ Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md).
 Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 
 <div align="center">
-  <sub>Built with Next.js 16, React 19, and Tailwind CSS v4. If this project helps you, consider starring the repository.</sub>
+  <sub>Independent open-source Wordle clone for browser play.</sub>
 </div>
