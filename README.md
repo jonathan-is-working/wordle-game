@@ -2,14 +2,16 @@
 
 # 🟩 Wordle
 
-**Responsive, animated Wordle clone for the browser.**
+**One word a day not enough? Play as many as you like.**
 
 [![CI](https://github.com/jonathan-is-working/wordle-game/actions/workflows/ci.yml/badge.svg)](https://github.com/jonathan-is-working/wordle-game/actions/workflows/ci.yml)
 [![Node.js 20.9+](https://img.shields.io/badge/Node.js-20.9%2B-5fa04e)](#install)
 [![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-blue)](#license)
 
-Guess the five-letter word in six tries, as many games as you like.
+A Wordle clone for the browser: guess the five-letter word in six tries.
 Built with Next.js 16, React 19 and TypeScript.
+
+<img src="assets/demo.gif" width="420" alt="A Wordle game in dark mode: after two guesses with green, yellow and gray tiles, the player types PLANT, the tiles flip to green one by one, and a Winner screen appears with confetti and the solve time.">
 
 </div>
 
@@ -18,10 +20,10 @@ Built with Next.js 16, React 19 and TypeScript.
 
 ## Features
 
-- **The rules you know, done right.** Green, yellow and gray hints handle repeated letters correctly.
-- **Every guess lands with a flourish.** Tiles flip, invalid words shake the row, and a win sets off confetti.
-- **A new word whenever you want.** 2,315 possible answers and more than 14,000 accepted words ship with the app, so there is no word server.
-- **Race the clock on any screen.** A timer runs while you play, with a physical or on-screen keyboard, in light or dark mode.
+- **One more game** - finish a word and start the next right away.
+- **Wins that feel like wins** - tiles flip, bad words shake, confetti falls.
+- **Race your own clock** - time each word, then share your time.
+- **Play where you are** - physical or on-screen keyboard, light or dark.
 
 ## Install
 
@@ -37,6 +39,8 @@ pnpm dev
 ## Use it
 
 Open [http://localhost:3000](http://localhost:3000) and click **Play Now**. After a game, **Share Score** copies your solve time and the page link to the clipboard.
+
+2,315 possible answers and more than 14,000 accepted words ship with the app, so there is no word server. The hints handle repeated letters correctly.
 
 The app includes Vercel Analytics for deployments on Vercel.
 
