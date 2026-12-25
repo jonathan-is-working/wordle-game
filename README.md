@@ -3,46 +3,29 @@
 # 🟩 Wordle
 
 **Responsive, animated Wordle clone for the browser.**
-_Play offline with built-in word lists, light and dark themes, a solve timer, and one-click score sharing._
 
-[![CI](https://img.shields.io/github/actions/workflow/status/jonathan-is-working/wordle-game/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/jonathan-is-working/wordle-game/actions)
-[![Language](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Framework](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![License](https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-blue?style=for-the-badge)](#-license)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
+[![CI](https://github.com/jonathan-is-working/wordle-game/actions/workflows/ci.yml/badge.svg)](https://github.com/jonathan-is-working/wordle-game/actions/workflows/ci.yml)
+[![Node.js 20.9+](https://img.shields.io/badge/Node.js-20.9%2B-5fa04e)](#install)
+[![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-blue)](#license)
 
-<p align="center">
-  <a href="#-features">Features</a> •
-  <a href="#-quick-start">Quick Start</a> •
-  <a href="#%EF%B8%8F-commands">Commands</a> •
-  <a href="#-contributing">Contributing</a> •
-  <a href="#-license">License</a>
-</p>
+Guess the five-letter word in six tries, as many games as you like.
+Built with Next.js 16, React 19 and TypeScript.
 
 </div>
 
----
-
-## ⚠️ Disclaimer
-
 > [!WARNING]
-> This is an independent open-source recreation created for educational and entertainment purposes. It is not affiliated with, endorsed, or sponsored by The New York Times Company or the original creator of Wordle.
+> **Disclaimer.** This is an independent open-source recreation created for educational and entertainment purposes. It is not affiliated with, endorsed, or sponsored by The New York Times Company or the original creator of Wordle.
 
----
+## Features
 
-## ✨ Features
+- **The rules you know, done right.** Green, yellow and gray hints handle repeated letters correctly.
+- **Every guess lands with a flourish.** Tiles flip, invalid words shake the row, and a win sets off confetti.
+- **A new word whenever you want.** 2,315 possible answers and more than 14,000 accepted words ship with the app, so there is no word server.
+- **Race the clock on any screen.** A timer runs while you play, with a physical or on-screen keyboard, in light or dark mode.
 
-- **Classic Wordle rules** - Accurate green, yellow, and gray letter hints, including duplicate letters.
-- **Smooth feedback** - Flipping tiles, invalid-word shake, and victory animations.
-- **Built-in word lists** - Over 2,300 answers and 10,000 valid guesses included offline.
-- **Desktop & mobile ready** - Play with a physical or on-screen keyboard in light or dark mode.
-- **Timer & sharing** - Track your solve time and copy your result grid in one click.
+## Install
 
----
-
-## 🚀 Quick Start
-
-**Prerequisites:** Node.js 20+ and `pnpm` (or `npm` / `yarn`).
+You need Node.js 20.9 or later and [pnpm](https://pnpm.io) (CI uses pnpm 10).
 
 ```sh
 git clone https://github.com/jonathan-is-working/wordle-game.git
@@ -51,32 +34,26 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+## Use it
 
----
+Open [http://localhost:3000](http://localhost:3000) and click **Play Now**. After a game, **Share Score** copies your solve time and the page link to the clipboard.
 
-## ⌨️ Commands
+The app includes Vercel Analytics for deployments on Vercel.
 
-| Command | Description |
+## Commands
+
+| Command | What it does |
 | :--- | :--- |
-| `pnpm dev` | Start the local development server |
-| `pnpm build` | Build for production and typecheck |
+| `pnpm dev` | Start the development server |
+| `pnpm build` | Build for production |
 | `pnpm start` | Serve the production build |
-| `pnpm lint` | Run ESLint checks |
-| `pnpm typecheck` | Run TypeScript type checks |
+| `pnpm lint` | Run ESLint |
+| `pnpm typecheck` | Run the TypeScript checks |
 
----
+## Contributing
 
-## 🤝 Contributing
+Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the local checks and guidelines.
 
-Issues and pull requests are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks and guidelines.
+## License
 
----
-
-## 📜 License
-
-Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-
-<div align="center">
-  <sub>Independent open-source Wordle clone for browser play.</sub>
-</div>
+[MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
